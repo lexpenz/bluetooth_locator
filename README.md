@@ -37,11 +37,6 @@ ffmpeg -i "fastlane/screenshots/en-US/iPhone 17 Pro Max-01_radar_close.png" \
   -vf "scale=640:-2:flags=lanczos" -q:v 4 assets/radar_close.jpg
 ```
 
-## When the app is live
-
-Replace the two "app store · coming soon" chips in `index.html` with a link to
-`https://apps.apple.com/app/id<APP_ID>`.
-
 ## Editing the policies
 
 Update the "last updated" line at the top of `privacy.html` or `terms.html`
