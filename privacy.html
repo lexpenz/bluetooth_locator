@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy policy · Bluetooth Locator</title>
-  <meta name="description" content="Privacy policy for the Bluetooth Locator app. No account, no analytics, no ads: what the app hears stays on your iPhone." />
+  <meta name="description" content="Privacy policy for the Bluetooth Locator app. No account, no ads, no analytics of our own: what the app hears stays on your phone." />
   <meta name="theme-color" content="#0b0e11" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -25,21 +25,29 @@
   <main class="wrap doc doc-page">
     <p class="label">bluetooth locator</p>
     <h1>Privacy policy</h1>
-    <p class="updated">last updated · December 22, 2026</p>
+    <p class="updated">last updated · December 28, 2026</p>
 
     <div class="callout">
       <p class="label">the short version</p>
       <p>
-        Bluetooth Locator has no account, no server, no analytics and no ads. The devices it hears, the places
-        it heard them from and the devices you save are stored on your iPhone and are never sent to us or to
-        anyone else. We don't sell, share or even receive your data.
+        Bluetooth Locator has no account, no server, no ads and no analytics of our own. The devices it hears, the places
+        it heard them from and the devices you save are stored on your phone and are never sent to us. We don't
+        sell your data, and we never receive it.
+      </p>
+      <p>
+        Street maps come from Apple on iPhone and from Google on Android. They receive the area shown, and on
+        Android Google also receives technical data about the app and your phone.
       </p>
     </div>
 
     <p>
-      This policy explains what the Bluetooth Locator app for iPhone and iPad (&ldquo;the app&rdquo;) does with
+      This policy explains what the Bluetooth Locator app for iPhone, iPad and Android (&ldquo;the app&rdquo;) does with
       information, and what the developer of the app (&ldquo;we&rdquo;, &ldquo;us&rdquo;) receives. You can
       reach us at <a href="mailto:apps@lexpenz.com">apps@lexpenz.com</a>.
+    </p>
+    <p>
+      Sections 01 to 06 describe the app on iPhone and iPad. On Android it works the same way, except for what
+      <a href="#android">section 07</a> says. Sections 08 to 13 apply to both.
     </p>
 
     <h2><span class="num">01</span>Bluetooth</h2>
@@ -162,13 +170,100 @@
       Apple provides these without your identity, and we use them only to fix problems.
     </p>
 
-    <h2><span class="num">07</span>When you contact us</h2>
+    <h2 id="android"><span class="num">07</span>On Android</h2>
+    <p>This section replaces what sections 01 to 06 say about the same subject.</p>
+
+    <h3>Permissions</h3>
+    <ul>
+      <li>
+        <strong>Nearby devices</strong> (Android 12 and later) and your <strong>precise location</strong> are asked
+        for right after the welcome screen. Android gives the app no scan results without them, so on Android the
+        app can't scan without location access.
+      </li>
+      <li>
+        <strong>Physical activity</strong> (Android 10 and later) is asked for the first time you use
+        <strong>Find on map</strong>, to count your steps.
+      </li>
+      <li>
+        <strong>Location all the time</strong> and, from Android 13 on, <strong>notifications</strong> are asked for
+        only when you switch on a left-behind alert.
+      </li>
+    </ul>
+
+    <h3>Bluetooth</h3>
+    <p>
+      Android shows apps the Bluetooth address of each device they hear. The app uses it to recognise the device
+      again and stores it on your phone. Many devices change this address regularly.
+    </p>
+    <p>
+      The app connects to a device when you tap <strong>Ring</strong>. Accessories that are already connected to
+      your phone are listed too: while you scan, the app reads their name and how strong their signal is over that
+      connection. The left-behind alert may also connect to a saved device for a moment, to find out whether it is
+      with you.
+    </p>
+
+    <h3>Location while the app is closed</h3>
+    <p>
+      Bluetooth Locator collects location data to tell you when you leave a saved device behind, even when the app
+      is closed or not in use, and only if you switch this alert on. Google Play services tells the app when you
+      leave the place where the device was last heard. The app then listens for the device for up to 20 seconds and
+      shows a notification if it isn't heard. If the device is with you, the app looks about every 15 minutes
+      whether you have arrived somewhere, and remembers that place as the one where the device was last heard.
+    </p>
+    <p>
+      The app keeps no record of the way you take and sends none of this to us. You can switch the alert off at any
+      time. Without it, the app uses your location only while it is open.
+    </p>
+
+    <h3>What leaves your phone</h3>
+    <ul>
+      <li>
+        <strong>Google Maps</strong> draws the street map. To do that, Google receives the area being shown. The map
+        is usually centred on you or on a place where a device was heard, so this area can show roughly where that
+        is. Google also receives your IP address, technical data about your phone and the app, an identifier made up
+        for Google Maps in this app, how the map is moved, and reports of crashes in the map. Google uses this data
+        to run and improve its services. The app doesn't send Google the list of devices it hears.
+      </li>
+      <li>
+        <strong>Directions.</strong> When you ask for directions to a saved device, its last place is handed to
+        Google Maps or, if you don't have it, to another map app, which may also receive the name you gave the
+        device, or to Google's website.
+      </li>
+      <li>
+        <strong>Google Play</strong> handles the purchase and the rating. We never see your payment details.
+      </li>
+      <li>
+        <strong>Find My and Find Hub.</strong> For devices that only their own network can find, a button opens
+        Apple's Find My website or Google's Find Hub app. No data is passed to them.
+      </li>
+    </ul>
+    <p>
+      Google processes this information under the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+    </p>
+
+    <h3>Backup</h3>
+    <p>
+      If Android's backup is on, a copy of the app's data (such as saved devices, their last places and your
+      settings) can be kept in your Google Account. Google encrypts these backups, and we can't read them. You can
+      turn backup off in your phone's settings.
+    </p>
+
+    <h3>Analytics, ads and tracking</h3>
+    <p>
+      The Android app has no ads, and we have added no analytics of our own. It contains Google's libraries for
+      maps, location, purchases and ratings; what the map library sends to Google is described above. If you share
+      usage and diagnostics data with Google, Google Play may give us crash reports and aggregate figures for the
+      app, without your identity. We use them only to fix problems.
+    </p>
+
+    <h2><span class="num">08</span>When you contact us</h2>
     <p>
       If you email us, we receive your email address and what you write. We use it only to answer you, don't
       share it with anyone, and delete the conversation when it is no longer needed to help you.
     </p>
 
-    <h2><span class="num">08</span>This website</h2>
+    <h2><span class="num">09</span>This website</h2>
     <p>
       This website uses no cookies, analytics or trackers. It is hosted on GitHub Pages, and GitHub may log
       visitors' IP addresses for security, as described in the
@@ -176,16 +271,19 @@
       Privacy Statement</a>.
     </p>
 
-    <h2><span class="num">09</span>Children</h2>
+    <h2><span class="num">10</span>Children</h2>
     <p>
-      The app is suitable for all ages and collects no personal information from anyone, children included.
+      We collect no personal information through the app from anyone, children included. On Android the app is
+      meant for people aged 13 and over, and Google Maps receives the data described in
+      <a href="#android">section 07</a>.
     </p>
 
-    <h2><span class="num">10</span>Your rights and choices</h2>
+    <h2><span class="num">11</span>Your rights and choices</h2>
     <ul>
       <li>
         You decide what the app may use: Bluetooth, Location and Motion can be turned on or off at any time in
-        Settings &rarr; Bluetooth Locator.
+        Settings &rarr; Bluetooth Locator. On Android, the permissions are in Settings &rarr; Apps &rarr;
+        Bluetooth Locator.
       </li>
       <li>
         You can delete the app's data yourself: the &ldquo;clear&rdquo; chip empties the device list, a saved
@@ -195,18 +293,19 @@
       <li>
         Because we hold no data from the app, there is nothing for us to access, correct, export or delete
         about you. Under the GDPR, the UK GDPR, the CCPA and similar laws you can still ask us about any emails
-        you've sent us, ask us to delete them, or complain to your data protection authority.
+        you've sent us, ask us to delete them, or complain to your data protection authority. For data that Apple or Google
+        received, please turn to them.
       </li>
       <li>We don't sell or share personal information, as those terms are defined by the CCPA.</li>
     </ul>
 
-    <h2><span class="num">11</span>Changes to this policy</h2>
+    <h2><span class="num">12</span>Changes to this policy</h2>
     <p>
       If the app starts handling information differently, we will update this policy and the date at the top
       before that version of the app is released.
     </p>
 
-    <h2><span class="num">12</span>Contact</h2>
+    <h2><span class="num">13</span>Contact</h2>
     <p>
       Questions about privacy: <a href="mailto:apps@lexpenz.com?subject=Bluetooth%20Locator%20privacy">apps@lexpenz.com</a>.
     </p>
